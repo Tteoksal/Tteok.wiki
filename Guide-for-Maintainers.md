@@ -19,6 +19,7 @@ $ git push origin master
 이 과정은 unstable과 master를 같은 브랜치로 만들기 위한 과정입니다.
 
 **주의**: **절대로** Pull Request가 conflict하다고 해도 바로 닫지 마세요. 우선은 보낸 사람에게 수정해달라고 요청을 해주시길 바랍니다.
+
 **주의**: 섣부르게 Pull Request를 Merge하지 마세요. 오류를 방지하기 위해 충분히 검토를 한 후 Merge하시기 바랍니다.
 
 # Push
