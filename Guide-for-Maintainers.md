@@ -1,5 +1,11 @@
 **참고**: 이 글은 이 프로젝트의 maintainer들을 위한 글입니다. ~~그리고 가장 말을 듣지 않는 누군가를 위해서 이기도 합니다.~~
 
+# 토의 방식
+토의는 무조건 Issue를 중심으로 합니다.
+또한 Pull Request를 할 사람은 중복 Pull Requeswt를 방지하기 위해 자신을 해당 이슈에 할당하시길 바랍니다. [[참고]](https://help.github.com/articles/assigning-issues-and-pull-requests-to-other-github-users/)
+
+Pull Request는 명세서 작성 중의 오류를 거르기 위해서만 사용합니다. 전체적인 틀은 Issue에서 정합니다.
+
 # Issue tag
 만약 `proposals` 이슈 중 수락이 되었다면 `accepted` tag를 달아주시길 바랍니다.
 오직 토의를 통해 허락된 이슈만 달아주시길 바랍니다.
