@@ -10,7 +10,21 @@ Pull Request는 명세서 작성 중의 오류를 거르기 위해서만 사용�
 만약 `proposals` 이슈 중 수락이 되었다면 `accepted` tag를 달아주시길 바랍니다.
 오직 토의를 통해 허락된 이슈만 달아주시길 바랍니다.
 
-# Merge Pull Request
+# Pull Request
+
+## Review Pull Request [[참고]](https://help.github.com/articles/about-pull-request-reviews/)
+1. Pull Request를 승인하고 싶을 경우
+어떤 Pull Request > Files Changed > Review Changes> > Approve
+순으로 진행하면 됩니다.
+
+2. Pull Request의 수정을 요청하고 싶을 경우
+    1. 어떤 Pull Request > Files Changed > Review Changed
+    2. 특정 파일에 원하는 라인에 커서를 가져다 놓으면 `+`가 뜸. 선택함
+    3. 뜬 창에 코멘트 입력 > Start a review
+    4. 원할 때까지 b~c 과정 반복.
+    5. Review Changes > Request Changes > Submit Reviews
+
+## Merge Pull Request
 Pull Request를 Merge할 경우에는 간단한 Commit History를 위해 `Rebase Pull Request`로 Merge해주시길 바랍니다. [[참고]](https://help.github.com/articles/merging-a-pull-request/)
 
 `Rebase Pull Request`는 fast-foward로 Merge가 됩니다.
