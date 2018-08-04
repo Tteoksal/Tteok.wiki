@@ -21,7 +21,7 @@ Pull Request는 명세서 작성 중의 오류를 거르기 위해서만 사용�
     1. 어떤 Pull Request > Files Changed > Review Changed
     2. 특정 파일에 원하는 라인에 커서를 가져다 놓으면 `+`가 뜸. 선택함
     3. 뜬 창에 코멘트 입력 > Start a review
-    4. 원할 때까지 b~c 과정 반복.
+    4. 원할 때까지 2~3 과정 반복.
     5. Review Changes > Request Changes > Submit Reviews
 
 ## Merge Pull Request
