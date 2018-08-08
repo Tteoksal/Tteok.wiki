@@ -25,9 +25,11 @@ Pull Request는 명세서 작성 중의 오류를 거르기 위해서만 사용�
     5. Review Changes > Request Changes > Submit Reviews
 
 ## Merge Pull Request
+### Merge 조건
 최소한 두명 이상의 Maintainer가 Approve 했을 경우에만(Review Pull Request > 1번 참고) Merge할 수 있습니다.
 ~현재는 자기 자신과 다른 한 사람이지만요... 미래가 있잖아요?~
 
+### Merge 방법
 Pull Request를 Merge할 경우에는 간단한 Commit History를 위해 `Rebase Pull Request`로 Merge해주시길 바랍니다. [[참고]](https://help.github.com/articles/merging-a-pull-request/)
 
 `Rebase Pull Request`는 fast-foward로 Merge가 됩니다.
